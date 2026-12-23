@@ -1,24 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="550" viewBox="0 0 640 550">
-  <rect width="640" height="550" rx="24" fill="#eef3f8"/>
-  <g fill="#fff" stroke="#6e8aa6" stroke-width="2">
-    <rect x="42" y="27" width="556" height="101" rx="14"/>
-    <rect x="42" y="158" width="556" height="101" rx="14"/>
-    <rect x="42" y="289" width="556" height="101" rx="14"/>
-    <rect x="42" y="420" width="556" height="101" rx="14"/>
-  </g>
-  <g fill="none" stroke="#2e5377" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M320 135v15m-7-7 7 7 7-7 M320 266v15m-7-7 7 7 7-7 M320 397v15m-7-7 7 7 7-7"/>
-  </g>
-  <g fill="#18354f" font-family="system-ui, sans-serif" font-size="31" font-weight="700" text-anchor="middle">
-    <text x="320" y="71">요청과 조건 입력</text>
-    <text x="320" y="202">Gemini Skills 참조</text>
-    <text x="320" y="333">에이전트가 코드 작성</text>
-    <text x="320" y="464">사람이 결과 확인</text>
-  </g>
-  <g fill="#334f69" font-family="system-ui, sans-serif" font-size="24" text-anchor="middle">
-    <text x="320" y="105">언어 · SDK 버전 · JSON 구조</text>
-    <text x="320" y="236">API 문서와 예제 찾기</text>
-    <text x="320" y="367">프로젝트에 맞는 호출 코드 초안</text>
-    <text x="320" y="498">SDK 호환성 · 샘플 응답 구조</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="352" height="350" viewBox="0 0 352 350">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#385979"/>
+    </marker>
+  </defs>
+  <rect width="352" height="350" rx="14" fill="#eef4fb"/>
+  <g fill="#122844" font-family="system-ui, sans-serif">
+    <rect x="16" y="16" width="320" height="64" rx="9" fill="#fff" stroke="#8299b4"/>
+    <text x="176" y="42" text-anchor="middle" font-size="20" font-weight="700">요청과 조건 전달</text>
+    <text x="176" y="66" text-anchor="middle" font-size="18" font-weight="500">SDK 버전과 원하는 JSON 구조</text>
+    <path d="M176 83V97" fill="none" stroke="#385979" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="16" y="100" width="320" height="64" rx="9" fill="#dfeeff" stroke="#8299b4"/>
+    <text x="176" y="126" text-anchor="middle" font-size="20" font-weight="700">Gemini Skills 참조</text>
+    <text x="176" y="150" text-anchor="middle" font-size="18" font-weight="500">API 문서와 예제 찾기</text>
+    <path d="M176 167V181" fill="none" stroke="#385979" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="16" y="184" width="320" height="64" rx="9" fill="#dfeeff" stroke="#8299b4"/>
+    <text x="176" y="210" text-anchor="middle" font-size="20" font-weight="700">에이전트가 코드 작성</text>
+    <text x="176" y="234" text-anchor="middle" font-size="18" font-weight="500">프로젝트 SDK에 맞춘 초안</text>
+    <path d="M176 251V265" fill="none" stroke="#385979" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="16" y="268" width="320" height="64" rx="9" fill="#dcf5ec" stroke="#8299b4"/>
+    <text x="176" y="294" text-anchor="middle" font-size="20" font-weight="700">검토자가 실행 결과 확인</text>
+    <text x="176" y="318" text-anchor="middle" font-size="18" font-weight="500">SDK 호환성과 샘플 응답</text>
   </g>
 </svg>
