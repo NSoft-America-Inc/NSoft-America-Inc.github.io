@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="352" height="288" viewBox="0 0 352 288">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="5" markerHeight="5" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#385979"/>
+    </marker>
+  </defs>
+  <rect width="352" height="288" rx="14" fill="#eef4fb"/>
+  <g fill="#122844" font-family="system-ui, sans-serif">
+    <text x="16" y="34" text-anchor="start" font-size="22" font-weight="700">월간 보고서만 바꿀 때</text>
+    <rect x="16" y="46" width="144" height="46" rx="9" fill="#fff" stroke="#8299b4"/>
+    <text x="88" y="76" text-anchor="middle" font-size="19" font-weight="600">월간 수정</text>
+    <path d="M163 69H189" fill="none" stroke="#385979" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="192" y="46" width="144" height="46" rx="9" fill="#dcf5ec" stroke="#8299b4"/>
+    <text x="264" y="76" text-anchor="middle" font-size="19" font-weight="600">CSV 확인</text>
+    <path d="M16 108H336" stroke="#a6b8cc"/>
+    <text x="16" y="141" text-anchor="start" font-size="22" font-weight="700">두 보고서를 따로 고칠 때</text>
+    <rect x="16" y="154" width="144" height="46" rx="9" fill="#dfeeff" stroke="#8299b4"/>
+    <text x="88" y="184" text-anchor="middle" font-size="19" font-weight="600">월간 수정</text>
+    <rect x="192" y="154" width="144" height="46" rx="9" fill="#dfeeff" stroke="#8299b4"/>
+    <text x="264" y="184" text-anchor="middle" font-size="19" font-weight="600">분기 수정</text>
+    <path d="M88 201V213H264V201" fill="none" stroke="#385979" stroke-width="2"/>
+    <path d="M176 213V225" fill="none" stroke="#385979" stroke-width="2" marker-end="url(#arrow)"/>
+    <rect x="16" y="228" width="320" height="44" rx="9" fill="#dcf5ec" stroke="#8299b4"/>
+    <text x="176" y="257" text-anchor="middle" font-size="19" font-weight="600">변경을 합쳐 두 CSV 확인</text>
+  </g>
+</svg>

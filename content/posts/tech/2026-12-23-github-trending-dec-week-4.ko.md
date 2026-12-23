@@ -1,5 +1,5 @@
 ---
-title: "코딩 에이전트에 어떤 지식을 맡길까요? 12월 4주 GitHub 트렌드"
+title: "GitHub 트렌딩 Top 10 +2 (12월 4주)"
 date: 2026-12-23T15:00:00-06:00
 draft: false
 translationKey: github-trending-2026-dec-week-4
@@ -7,62 +7,50 @@ tags: ["GitHub", "AI-Agents", "Gemini", "Rust"]
 categories: ["GitHub Trends", "Tech"]
 topics: ["Trends"]
 series: ["GitHub Trends"]
-description: "12월 4주 GitHub 트렌딩 12개 항목에서 코딩 에이전트의 지침·스킬·플러그인과 개발 도구를 고르는 기준을 살펴봅니다."
+description: "12월 4주 GitHub 트렌딩 영상이 소개한 12개 위치를 정리하고, Gemini API 코드를 작성할 때 스킬을 활용하는 흐름을 살펴봅니다."
 author: "NSoft America"
 ---
 
-코딩 에이전트에 회의 메모를 정리하는 기능을 맡겼더니 프로젝트에 설치된 SDK와 맞지 않는 코드가 나온다면, 무엇을 먼저 바꿔야 할까요? 저장소에서 지켜야 할 규칙, API를 쓰는 절차, 외부 서비스에 연결하는 권한은 서로 다른 문제입니다. 12월 4주 GitHub 주간 트렌딩에 오른 Gemini Skills, Claude Code 실무 자료, OpenAI 플러그인 모음은 팀이 이 문제를 다루는 여러 방식을 보여 줍니다. 같은 목록의 영상 제작 도구, 로컬 앱, 분산 스토리지는 각기 다른 채택 기준이 필요합니다.
+{{< december-23-article-style >}}
 
-## 12개 항목 한눈에 보기
+코딩 에이전트에 회의 메모에서 할 일을 뽑는 기능을 맡겼다고 해 봅시다. 설치된 SDK에서 동작하지 않는 함수로 초안을 만들었다면, 프로젝트의 버전과 그 버전에 맞는 API 예제를 먼저 알려 주세요. 이번 GitHub 트렌딩 8위의 Gemini Skills는 에이전트가 API 문서와 예제를 찾을 때 참고할 자료입니다. 초안이 나오면 사람이 호출 방식과 응답 내용을 확인합니다.
 
-집계 시각은 순위 자료에 기록된 **2026년 12월 23일 오전 6시(KST)**입니다. 1~10위와 추가 1은 당시 GitHub 주간 트렌딩의 표시 순서이며, 추가 2는 12월 22일 밤의 일간 1위로 기록된 항목입니다. GitHub의 표시 순서와 주간 스타 증가량은 별개로 기록했습니다. 당시 GitHub 페이지의 스냅샷은 확보하지 못했습니다. 저장소를 식별한 항목은 공식 저장소의 프로젝트 설명을 대조했습니다.
+## 12월 4주 GitHub 트렌딩 12개 항목
 
-| 순위 | 저장소 | 용도 | 확인 범위 |
-| --- | --- | --- | --- |
-| 1위 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 코딩 에이전트로 제품 소개 영상과 모션 그래픽을 코드로 만듭니다. | 공식 저장소 설명 |
-| 2위 | [openai/plugins](https://github.com/openai/plugins) | OpenAI 플러그인 모음입니다. | 공식 저장소 설명 |
-| 3위 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | Claude Code의 설정과 작업 요령을 정리한 커뮤니티 자료입니다. | 공식 저장소 설명 |
-| 4위 | — | 보안 테스트 자동화 | 일반 분류만 표시 |
-| 5위 | [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | AI 학습·추론 워크로드를 위한 분산 파일 시스템입니다. | 공식 저장소 설명 |
-| 6위 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust로 만든 비공식 Microsoft Teams 채팅 클라이언트입니다. | 공식 저장소 설명 |
-| 7위 | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 프로세스와 자원 사용량을 볼 수 있는 Rust 기반 Windows 작업 관리자입니다. | 공식 저장소 설명 |
-| 8위 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Gemini API와 SDK를 연동할 때 에이전트가 읽는 문서와 예제 모음입니다. | 공식 저장소 설명 |
-| 9위 | 미확인 | 콘텐츠 열람 앱 | 분류만 확인. 저장소 미확인 |
-| 10위 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 회의를 기록하고 전사·요약하는 로컬 우선 앱입니다. | 공식 저장소 설명 |
-| 추가 1 (주간 12위) | [commaai/openpilot](https://github.com/commaai/openpilot) | 지원 차량에 운전자 보조 기능을 제공하는 오픈소스 프로젝트입니다. | 공식 저장소 설명 |
-| 추가 2 (일간 1위) | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | 격리 환경에서 컴퓨터 사용 작업을 실험하는 에이전트입니다. | 공식 저장소 설명 |
+Solostack의 영상 설명란을 바탕으로 정리한 집계 시각은 **2026년 12월 23일 오전 6시(KST)**입니다. 1~10위와 추가 1은 당시 GitHub 주간 트렌딩의 표시 순서를 따랐습니다. 추가 2는 영상에서 12월 22일 밤의 일간 1위로 소개했습니다. 표시 순서와 주간 스타 증가량은 별개입니다. 저장소를 식별한 항목은 공식 설명을 대조했습니다. 당시 트렌딩 페이지의 스냅샷은 확보하지 못했습니다.
 
-## 저장소 지침, 스킬, 플러그인을 어디에 쓸까요?
-
-| 필요한 것 | 도구의 역할 | 적용 예 |
+| 순위 | 저장소 | 용도 |
 | --- | --- | --- |
-| 작업마다 적용할 팀 규칙 | Codex는 시작할 때 작업 위치에 해당하는 `AGENTS.md` 지침을 읽습니다. 작업 디렉터리에 가까운 지침으로 범위를 좁힐 수 있습니다. | API 코드를 고칠 때 어떤 테스트를 실행하고 생성 파일을 어떻게 다루는지 기록합니다. |
-| 특정 작업에서 반복하는 절차와 참고 자료 | 스킬은 `SKILL.md`를 중심으로 예제와 참고 문서, 필요에 따라 스크립트를 묶습니다. Codex는 작업에 맞는 스킬을 선택하면 상세 지침을 읽습니다. | Gemini SDK 버전을 확인하고 구조화 출력 예제를 찾아 테스트용 코드를 작성하는 절차를 묶습니다. |
-| 여러 사람이 같은 기능 묶음을 설치하는 방법 | 플러그인은 배포 단위입니다. 스킬을 묶거나 외부 서비스 도구를 제공하는 MCP 서버를 포함할 수 있습니다. | 여러 팀이 이슈 조회 기능과 검수 보고서 작성 스킬을 함께 설치해 사용할 수 있습니다. |
+| 1위 | [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic) | 코딩 에이전트로 제품 소개 영상과 모션 그래픽을 코드로 만듭니다. |
+| 2위 | [openai/plugins](https://github.com/openai/plugins) | OpenAI 플러그인 모음입니다. |
+| 3위 | [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice) | Claude Code의 설정과 작업 요령을 정리한 커뮤니티 자료입니다. |
+| 4위 | | 보안 테스트 자동화 |
+| 5위 | [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS) | AI 학습·추론 워크로드를 위한 분산 파일 시스템입니다. |
+| 6위 | [danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams) | Rust로 만든 비공식 Teams 채팅 앱입니다. |
+| 7위 | [Ray-lea/Argus](https://github.com/Ray-lea/Argus) | 프로세스와 자원 사용량을 볼 수 있는 Rust 기반 Windows 작업 관리자입니다. |
+| 8위 | [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills) | Gemini API와 SDK를 연동할 때 에이전트가 읽는 문서와 예제 모음입니다. |
+| 9위 | 원본에서 저장소 미확인 | 콘텐츠 열람 앱 |
+| 10위 | [fastrepl/anarlog](https://github.com/fastrepl/anarlog) | 회의를 기록하고 전사·요약하는 로컬 우선 앱입니다. |
+| 추가 1 (주간 12위) | [commaai/openpilot](https://github.com/commaai/openpilot) | 지원 차량에 운전자 보조 기능을 제공하는 오픈소스 프로젝트입니다. |
+| 추가 2 (일간 1위) | [NVIDIA/NOCA](https://github.com/NVIDIA/NOCA) | 격리 환경에서 컴퓨터 사용 작업을 실험하는 에이전트입니다. |
 
-한 저장소에서 API 통합 규칙을 공통으로 지켜야 한다면 지침 파일에 짧게 기록해 보세요. SDK별 예제와 확인 단계가 늘어나면 그 부분을 스킬로 묶어 유지할 수 있습니다. 여러 팀에 배포하거나 연결 도구를 함께 제공해야 할 때는 플러그인이 맞습니다. 사용 중인 에이전트가 해당 파일과 패키지를 어떻게 발견하는지, 필요한 연결과 권한이 있는지 먼저 확인합니다. 지침과 스킬이 모델의 작업을 안내하므로 파일 접근이나 외부 쓰기 제한은 실행 환경의 권한으로도 설정합니다. Claude Code 커뮤니티 자료의 설정 예제를 참고할 경우에는 팀에서 쓰는 제품 버전과 적용 범위를 공식 문서와 맞춰 봅니다.
+## Gemini API 예제는 설치된 SDK에 맞춰 봅니다
 
-## Gemini API 연결 예시: 회의 메모에서 할 일 추출하기
+가상의 회의 메모에서 요약과 할 일 목록을 JSON으로 받는다고 가정합니다. 에이전트에게 설치된 SDK 버전, 사용할 모델, 가상 메모, 필요한 JSON 필드를 줍니다. 담당자가 언급되지 않은 할 일은 담당자 값을 비워 두도록 요청합니다. 에이전트는 Gemini Skills에서 구조화 출력에 관한 문서와 예제를 찾아 호출 코드의 초안을 만듭니다.
 
-예를 들어 내부 도구에서 회의 메모를 받아 요약과 할 일을 구조화한다고 가정합니다. 에이전트에는 설치된 SDK 버전, 사용할 모델, 가상 회의 메모, 원하는 JSON 필드를 줍니다. 할 일마다 작업 내용과 담당자 필드를 두고, 메모에 담당자가 없으면 `null`을 허용합니다. Gemini Skills의 API 개발 스킬은 에이전트가 구조화 출력의 호출 예제를 찾고 구현 초안을 만드는 데 쓸 수 있습니다.
+{{< figure src="/images/gemini-skills-workflow.ko.svg?v=article-layout" alt="팀이 SDK 버전과 원하는 JSON 구조를 줍니다. 에이전트는 Gemini Skills의 API 예제를 찾아 호출 코드를 작성합니다. 검토자는 SDK 호환성과 예시 응답을 확인합니다." caption="SDK 버전과 기대하는 JSON 구조를 먼저 정해 두면, 초안을 받아 무엇을 확인할지 알 수 있습니다." >}}
 
-리뷰에서는 모델이 구조화 출력을 지원하는지, 예제의 호출 형식이 프로젝트 SDK와 맞는지 확인합니다. Gemini가 지원하는 JSON Schema 범위 안에서 필드를 정의하고, 애플리케이션에서도 응답을 파싱하고 검증합니다. 스키마가 담당자 필드를 허용해도 그 사람이 실제로 메모에 있었는지까지 확인해 주지는 않습니다. 담당자가 없는 입력과 여러 사람이 함께 언급된 입력을 넣어, 원문에 근거한 값만 결과에 남는지 검사합니다. API 키는 에이전트 입력과 로그에서 제외합니다.
+검토자는 예제의 호출 방식이 프로젝트의 SDK에 맞는지 먼저 봅니다. 그다음 가상 메모를 넣고 필요한 필드가 들어 있는지, 담당자가 메모에 없을 때 응답에서도 비어 있는지 확인합니다. JSON 구조가 맞아도 모델이 원문과 다른 값을 넣을 수 있기 때문입니다. 스킬의 효과를 비교하려면 같은 에이전트, SDK, 모델, 입력을 쓰고 스킬 사용 여부만 바꿔 첫 실행과 응답을 기록합니다. 이 비교는 아직 실행하지 않았습니다.
 
-{{< figure src="/images/gemini-skills-workflow.ko.svg" alt="요청과 SDK 버전 및 JSON 구조를 입력하고, 에이전트가 Gemini Skills를 참조해 코드 초안을 만들면, 사람이 문서와 샘플 응답을 확인하는 네 단계" caption="Gemini Skills를 참조하는 단계와 사람이 SDK 호환성 및 응답 구조를 확인하는 단계를 보여 줍니다." >}}
+## 도구를 써 보기 전에 확인할 한 가지
 
-스킬의 효과를 확인하려면 같은 에이전트, 같은 SDK와 모델 버전, 같은 입력으로 스킬 적용 전후의 코드 초안을 비교할 수 있습니다. 첫 실행 성공 여부, 기대한 JSON 구조, 원문과 값의 일치 여부, 리뷰 중 수정한 항목을 각각 기록합니다. 여기서는 문서와 예제를 대조했으며 이 비교를 실행하지 않았습니다.
+영상 제작을 반복한다면 Cinetic으로 짧은 장면을 만들고 문구를 바꿔 다시 렌더링하는 데 걸리는 시간을 재 볼 수 있습니다. 데스크톱 앱을 바꿀 때는 지금 자주 쓰는 작업으로 시험합니다. 예를 들어 Argus는 자원 사용량을 확인할 때 열어 보고, 비공식 Teams 클라이언트인 rusty-teams는 필요한 채팅 기능과 조직 계정 정책을 먼저 확인합니다.
 
-## 다른 도구는 무엇을 확인하고 고를까요?
+영상 설명란에 따르면 Argus의 주간 스타는 **11,237개** 늘었습니다. 영상에 소개된 시작 시간은 부하가 걸린 노트북 한 대에서 Argus 약 1초, Windows 작업 관리자 약 6초였습니다. 이 글에서는 스타 증가량을 다시 집계하거나 시작 시간을 측정하지 않았습니다.
 
-- **영상 제작을 코드로 반복해야 할 때.** Cinetic은 코딩 에이전트로 제품 소개 영상과 모션 그래픽을 만드는 프로젝트입니다. 같은 화면에서 문구나 제품 이미지만 바뀌는 짧은 데모라면 한 장면을 만든 뒤 수정과 재렌더링에 드는 시간을 비교해 볼 수 있습니다. 기본 로컬 렌더러를 쓸 때는 Python 3.10 이상과 FFmpeg가 필요합니다. 출시 자료에는 출력 해상도, 자막 가독성, 폰트·이미지 사용 권한도 확인합니다.
-- **데스크톱에서 작업 흐름을 단순화할 때.** Argus는 Windows의 프로세스와 자원 사용량을 살피는 도구이고, rusty-teams는 Teams 채팅용 비공식 클라이언트입니다. 전자는 자주 쓰는 진단 화면까지 걸리는 시간과 표시 정보를, 후자는 조직 계정 정책과 필요한 채팅 기능의 지원 범위를 확인합니다. 순위 자료는 Argus의 주간 스타 증가량을 **11,237개**로 기록합니다. Argus 약 1초와 Windows 작업 관리자 약 6초는 부하 상태의 노트북 한 대에서 나온 사례이며, 스타 증가량과 시작 시간은 이 글에서 직접 재현하지 않았습니다. 회의용 anarlog는 로컬 저장을 내세웁니다. 실시간 기기 내 전사는 지원되는 Apple Silicon Mac이 필요합니다. 실제 회의에 쓰기 전에 전사와 요약이 각각 어느 기기나 제공자에서 실행되는지 확인합니다.
-- **여러 학습 작업이 같은 데이터에 접근할 때.** 3FS는 SSD와 RDMA 네트워크를 활용하는 공유 분산 파일 시스템입니다. 여러 작업이 동시에 데이터셋을 읽는데 저장소 처리량이 병목이라면, 대표 데이터셋에서 읽기 처리량과 장애 복구에 드는 시간을 기존 방식과 비교할 수 있습니다. 필요한 장비와 운영 공수까지 평가해야 합니다.
-- **화면을 조작하는 에이전트를 평가할 때.** NOCA는 격리된 대상 머신에서 데스크톱·브라우저 작업을 수행하는 에이전트입니다. 테스트 데이터로 양식 입력이나 읽기 작업을 시켜 결과와 실패 지점을 확인할 수 있습니다. 운영 계정 연결 전에 대상 머신에 접근 가능한 파일과 네트워크, 허용할 작업의 범위를 확인합니다.
+## 참고 자료
 
-이번 목록에서 바로 살펴볼 만한 작은 작업은 버전이 정해진 API 연동입니다. 팀 규칙은 저장소 지침에 두고 반복 절차와 예제는 스킬로 관리하면, 코드가 실패했을 때 어떤 단계에서 잘못됐는지 추적할 수 있습니다. 배포할 플러그인이나 새 인프라의 가치는 팀이 필요한 기능을 대표 작업으로 검증한 뒤 판단합니다.
-
-## 출처
-
-- 순위·집계 시각·Argus 비교 수치는 [Solostack 원본 영상과 설명란](https://www.youtube.com/watch?v=Cg_972Y3Kp4)을 참조한 기존 순위 기록을 따랐습니다. [GitHub 주간 트렌딩](https://github.com/trending?since=weekly)은 현재 목록을 표시합니다.
-- 도구 용도는 표의 공식 저장소 링크에서 확인했습니다. 지침과 배포 방식은 [Codex의 AGENTS.md](https://developers.openai.com/codex/guides/agents-md), [스킬 문서](https://developers.openai.com/codex/skills), [OpenAI 플러그인 구성](https://developers.openai.com/plugins/concepts/plugins)을 참고했습니다.
-- API 적용 예시는 [Gemini Skills](https://github.com/google-gemini/gemini-skills)와 [Gemini API 구조화 출력 문서](https://ai.google.dev/gemini-api/docs/structured-output)를 대조했습니다.
+- [Solostack 원본 영상과 설명란](https://www.youtube.com/watch?v=Cg_972Y3Kp4) · [GitHub 주간 트렌딩](https://github.com/trending?since=weekly)
+- 항목별 영상 구간 ([1위](https://www.youtube.com/watch?v=Cg_972Y3Kp4&t=640s) · [2위](https://www.youtube.com/watch?v=Cg_972Y3Kp4&t=448s) · [3위](https://www.youtube.com/watch?v=Cg_972Y3Kp4&t=397s) · [5위](https://www.youtube.com/watch?v=Cg_972Y3Kp4&t=289s) · [6위](https://www.youtube.com/watch?v=Cg_972Y3Kp4&t=232s) · [7위](https://www.youtube.com/watch?v=Cg_972Y3Kp4&t=177s) · [8위](https://www.youtube.com/watch?v=Cg_972Y3Kp4&t=133s) · [9위](https://www.youtube.com/watch?v=Cg_972Y3Kp4&t=102s) · [10위](https://www.youtube.com/watch?v=Cg_972Y3Kp4&t=43s) · [추가 1 (주간 12위)](https://www.youtube.com/watch?v=Cg_972Y3Kp4&t=503s) · [추가 2 (일간 1위)](https://www.youtube.com/watch?v=Cg_972Y3Kp4&t=574s))
+- Argus 측정 조건은 [영상 속 Argus 비교](https://www.youtube.com/watch?v=Cg_972Y3Kp4&t=190s)에서 확인할 수 있습니다.
+- [Gemini Skills 저장소](https://github.com/google-gemini/gemini-skills) · [Gemini API 구조화 출력 문서](https://ai.google.dev/gemini-api/docs/structured-output)
