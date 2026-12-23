@@ -4,7 +4,7 @@ date: 2026-04-01T09:00:00-05:00
 weight: 1
 draft: false
 tags: ["Roadmap", "RAMP", "CloudMigration", "Governance", "Execution", "GCP", "NSoft"]
-categories: ["Cloud", "Strategy"]
+categories: ["Engineering", "Cloud", "Strategy"]
 description: "NSoft America의 Google Cloud 전환을 위한 단계별 이행 전략 및 리스크 관리 계획 (최종 제7부)"
 author: "NSoft America Engineering Team"
 ---

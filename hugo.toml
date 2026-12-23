@@ -76,46 +76,80 @@ theme = "PaperMod"
       url = "https://nsoftinc.com"
 
 [[languages.ko.menu.main]]
+  name = "AI 활용법"
+  url = "/categories/ai-workflows/"
+  weight = 10
+  params.term = true
+
+[[languages.ko.menu.main]]
+  name = "GitHub 트렌드"
+  url = "/categories/github-trends/"
+  weight = 20
+  params.term = true
+
+[[languages.ko.menu.main]]
+  name = "엔지니어링"
+  url = "/categories/engineering/"
+  weight = 30
+  params.term = true
+
+[[languages.ko.menu.main]]
   name = "뉴스"
   url = "/categories/news/"
-  weight = 10
-
-[[languages.ko.menu.main]]
-  name = "기술"
-  url = "/categories/tech/"
-  weight = 20
-
-[[languages.ko.menu.main]]
-  name = "클라우드"
-  url = "/categories/cloud/"
-  weight = 30
+  weight = 40
+  params.term = true
 
 [[languages.ko.menu.main]]
   name = "전체 글"
   url = "/posts/"
-  weight = 40
+  weight = 50
 
 [[languages.ko.menu.main]]
   name = "채용"
   url = "/recruiting/"
-  weight = 50
+  weight = 60
 
 [[languages.ko.menu.main]]
   name = "소개"
   url = "/about/"
-  weight = 60
+  weight = 70
 
 [[languages.en.menu.main]]
-  name = "Tech"
-  url = "/categories/tech/"
+  name = "AI Workflows"
+  url = "/categories/ai-workflows/"
   weight = 10
+  params.term = true
+
+[[languages.en.menu.main]]
+  name = "GitHub Trends"
+  url = "/categories/github-trends/"
+  weight = 20
+  params.term = true
+
+[[languages.en.menu.main]]
+  name = "Engineering"
+  url = "/categories/engineering/"
+  weight = 30
+  params.term = true
+
+[[languages.en.menu.main]]
+  name = "News (Korean)"
+  url = "/categories/news/"
+  weight = 40
+  params.defaultLanguage = true
 
 [[languages.en.menu.main]]
   name = "All Posts"
   url = "/posts/"
-  weight = 20
+  weight = 50
+
+[[languages.en.menu.main]]
+  name = "Careers (Korean)"
+  url = "/recruiting/"
+  weight = 60
+  params.defaultLanguage = true
 
 [[languages.en.menu.main]]
   name = "About NSoft"
   url = "https://nsoftinc.com"
-  weight = 30
+  weight = 70

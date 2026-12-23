@@ -4,7 +4,7 @@ date: 2026-03-26T16:05:00-05:00
 weight: 1
 draft: false
 tags: ["Anthropic", "Claude", "AI-Agents", "ComputerUse", "SoftwareEngineering", "Automation"]
-categories: ["Tech"]
+categories: ["Engineering", "Tech"]
 description: "AI 에이전트의 최대 약점인 '장기 기억과 일관성'을 해결하기 위한 앤스로픽의 새로운 블루프린트(청사진)를 분석합니다. 2단 에이전트 시스템과 체계적인 환경 구축이 어떤 변화를 가져올까요?"
 author: "NSoft America"
 ---

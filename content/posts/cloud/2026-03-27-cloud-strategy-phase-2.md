@@ -4,7 +4,7 @@ date: 2026-03-27
 weight: 6
 draft: false
 tags: ["cloud-strategy", "GCP", "AWS", "resource-coverage", "infrastructure-compatibility"]
-categories: ["Cloud", "Strategy"]
+categories: ["Engineering", "Cloud", "Strategy"]
 description: "AWS와 GCP의 핵심 리소스(Compute, Storage, Network, DB)를 1:1 비교 분석하고, GCP의 아키텍처 수용성 및 리소스 커버리지를 검증합니다 (제2부)"
 author: "NSoft America Engineering Team"
 ---
