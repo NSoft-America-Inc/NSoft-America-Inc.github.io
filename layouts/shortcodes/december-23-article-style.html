@@ -1,0 +1,39 @@
+<style id="december-23-article-style">
+.post-single:has(#december-23-article-style) :is(.post-title, .post-content) {
+    word-break: keep-all;
+    overflow-wrap: normal;
+}
+.post-content:has(#december-23-article-style) :is(code, table a) {
+    overflow-wrap: anywhere;
+}
+.post-content:has(#december-23-article-style) figure {
+    max-width: 25rem;
+    margin-inline: auto;
+}
+.post-content:has(#december-23-article-style) figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 0;
+}
+.post-content:has(#december-23-article-style) figcaption {
+    margin-top: .65rem;
+    text-align: start;
+}
+.post-content:has(#december-23-article-style) table {
+    display: table;
+    width: 100%;
+    table-layout: fixed;
+}
+.post-content:has(#december-23-article-style) table :is(th, td) {
+    min-width: 0;
+    padding: .5rem .375rem;
+    vertical-align: top;
+}
+.post-content:has(#december-23-article-style) table :is(th, td):first-child {
+    width: 19%;
+}
+.post-content:has(#december-23-article-style) table :is(th, td):nth-child(2) {
+    width: 32%;
+}
+</style>

@@ -1,15 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="352" height="284" viewBox="0 0 352 284">
-<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0l10 5-10 5z" fill="#385979"/></marker></defs>
-<rect width="352" height="284" rx="16" fill="#eef4fb"/>
-<g font-family="system-ui, sans-serif" fill="#122844">
-<text x="20" y="34" fill="#122844" font-size="22" font-weight="700">이슈에 남길 기록</text>
-<rect x="20" y="50" width="312" height="46" rx="9" fill="#fff" stroke="#8299b4"/>
-<text x="176" y="79" text-anchor="middle" font-size="18" font-weight="650">기준 버전　커밋 X</text>
-<rect x="20" y="104" width="312" height="46" rx="9" fill="#fff" stroke="#8299b4"/>
-<text x="176" y="133" text-anchor="middle" font-size="18" font-weight="650">확인　2026-12-31 / 빈칸</text>
-<rect x="20" y="158" width="312" height="46" rx="9" fill="#fff" stroke="#8299b4"/>
-<text x="176" y="187" text-anchor="middle" font-size="18" font-weight="650">남음　회계 시스템 가져오기</text>
-<rect x="20" y="212" width="312" height="52" rx="9" fill="#dcf5ec" stroke="#8299b4"/>
-<text x="176" y="244" text-anchor="middle" font-size="18" font-weight="650">다음　월간 CSV의 날짜 대조</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="352" height="256" viewBox="0 0 352 256">
+  <rect width="352" height="256" rx="14" fill="#eef4fb"/>
+  <g fill="#122844" font-family="system-ui, sans-serif">
+    <text x="16" y="35" text-anchor="start" font-size="22" font-weight="700">이슈에 남기는 인계 기록</text>
+    <rect x="16" y="50" width="320" height="44" rx="9" fill="#fff" stroke="#8299b4"/>
+    <text x="176" y="79" text-anchor="middle" font-size="19" font-weight="600">기준 버전 · 커밋 X</text>
+    <rect x="16" y="102" width="320" height="44" rx="9" fill="#fff" stroke="#8299b4"/>
+    <text x="176" y="131" text-anchor="middle" font-size="19" font-weight="600">확인한 값 · 2026-12-31 / 빈칸</text>
+    <rect x="16" y="158" width="320" height="64" rx="9" fill="#dcf5ec" stroke="#8299b4"/>
+    <text x="176" y="184" text-anchor="middle" font-size="20" font-weight="700">다음 작업</text>
+    <text x="176" y="208" text-anchor="middle" font-size="18" font-weight="500">가져오기 후 날짜 열 대조</text>
+  </g>
 </svg>
