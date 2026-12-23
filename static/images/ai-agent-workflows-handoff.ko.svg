@@ -6,10 +6,10 @@
 <rect x="20" y="50" width="312" height="46" rx="9" fill="#fff" stroke="#8299b4"/>
 <text x="176" y="79" text-anchor="middle" font-size="18" font-weight="650">기준 버전　커밋 X</text>
 <rect x="20" y="104" width="312" height="46" rx="9" fill="#fff" stroke="#8299b4"/>
-<text x="176" y="133" text-anchor="middle" font-size="18" font-weight="650">확인　월말 날짜와 빈칸</text>
+<text x="176" y="133" text-anchor="middle" font-size="18" font-weight="650">확인　2026-12-31 / 빈칸</text>
 <rect x="20" y="158" width="312" height="46" rx="9" fill="#fff" stroke="#8299b4"/>
-<text x="176" y="187" text-anchor="middle" font-size="18" font-weight="650">남은 검증　회계 시스템 가져오기</text>
+<text x="176" y="187" text-anchor="middle" font-size="18" font-weight="650">남음　회계 시스템 가져오기</text>
 <rect x="20" y="212" width="312" height="52" rx="9" fill="#dcf5ec" stroke="#8299b4"/>
-<text x="176" y="244" text-anchor="middle" font-size="18" font-weight="650">다음　CSV 가져오기 실행</text>
+<text x="176" y="244" text-anchor="middle" font-size="18" font-weight="650">다음　월간 CSV의 날짜 대조</text>
 </g>
 </svg>
