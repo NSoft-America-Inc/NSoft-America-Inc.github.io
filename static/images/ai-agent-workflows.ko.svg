@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 538" width="460" height="538">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0l10 5-10 5z" fill="#46627d"/>
+    </marker>
+  </defs>
+  <rect width="460" height="538" rx="20" fill="#f2f6fb"/>
+  <g fill="none" stroke="#46627d" stroke-width="2">
+    <path d="M230 92v24"/>
+    <path d="M230 116H124v20" marker-end="url(#arrow)"/>
+    <path d="M230 116h106v20" marker-end="url(#arrow)"/>
+    <path d="M124 210v22h106m106-22v22H230"/>
+    <path d="M230 232v20" marker-end="url(#arrow)"/>
+    <path d="M230 322v26m0 72v26" marker-end="url(#arrow)"/>
+    <path d="M92 386H60V290h32" stroke-dasharray="4 4" marker-end="url(#arrow)"/>
+  </g>
+  <g stroke-width="1.4">
+    <rect x="92" y="22" width="276" height="70" rx="12" fill="#fff" stroke="#b0c2d6"/>
+    <rect x="34" y="138" width="180" height="72" rx="12" fill="#e2efff" stroke="#82a9d4"/>
+    <rect x="246" y="138" width="180" height="72" rx="12" fill="#e2efff" stroke="#82a9d4"/>
+    <rect x="92" y="252" width="276" height="70" rx="12" fill="#fff" stroke="#b0c2d6"/>
+    <rect x="92" y="350" width="276" height="70" rx="12" fill="#ddf5eb" stroke="#7aaf9a"/>
+    <rect x="92" y="448" width="276" height="68" rx="12" fill="#fff" stroke="#b0c2d6"/>
+  </g>
+  <g text-anchor="middle" font-family="Apple SD Gothic Neo, Malgun Gothic, Noto Sans CJK KR, sans-serif" fill="#172e45">
+    <g font-size="21" font-weight="700">
+      <text x="230" y="52">공통 기준 확정</text>
+      <text x="124" y="169">보고서 A 수정</text>
+      <text x="336" y="169">보고서 B 수정</text>
+      <text x="230" y="282">한 판본에 통합</text>
+      <text x="230" y="380">별도 검증</text>
+      <text x="230" y="477">다음 세션에 인계</text>
+    </g>
+    <g font-size="16" fill="#34536e">
+      <text x="230" y="76">열 순서 · 날짜 형식 · 기대값</text>
+      <text x="124" y="193">A의 출력 검사</text>
+      <text x="336" y="193">B의 출력 검사</text>
+      <text x="230" y="306">공통 변경과 충돌 확인</text>
+      <text x="230" y="404">요구사항으로 실제 출력 대조</text>
+      <text x="230" y="501">커밋 · 검사 결과 · 다음 행동</text>
+      <text x="40" y="339">수정</text>
+    </g>
+  </g>
+</svg>
