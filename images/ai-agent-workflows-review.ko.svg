@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="352" height="341" viewBox="0 0 352 341">
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0l10 5-10 5z" fill="#385979"/></marker></defs>
+<rect width="352" height="341" rx="16" fill="#eef4fb"/>
+<g font-family="system-ui, sans-serif" fill="#122844">
+<text x="20" y="34" fill="#122844" font-size="22" font-weight="700">작성자</text>
+<rect x="20" y="49" width="312" height="49" rx="9" fill="#fff" stroke="#8299b4"/>
+<text x="176" y="79.5" text-anchor="middle" font-size="18" font-weight="650">날짜 코드 수정 · 테스트 실행</text>
+<path d="M176 99v27" fill="none" stroke="#385979" stroke-width="2" marker-end="url(#arrow)"/>
+<rect x="52" y="128" width="248" height="48" rx="9" fill="#dfeeff" stroke="#8299b4"/>
+<text x="176" y="158" text-anchor="middle" font-size="18" font-weight="650">변경 코드와 테스트 결과</text>
+<path d="M176 177v27" fill="none" stroke="#385979" stroke-width="2" marker-end="url(#arrow)"/>
+<text x="20" y="230" fill="#122844" font-size="22" font-weight="700">별도 검토자</text>
+<rect x="20" y="247" width="312" height="73" rx="9" fill="#dcf5ec" stroke="#8299b4"/>
+<text x="176" y="272" text-anchor="middle" font-size="18" font-weight="650">원래 요청에서 기대값 정하기</text><text x="176" y="295" text-anchor="middle" font-size="18">새 CSV에서 빈 날짜 칸 확인</text>
+</g>
+</svg>
