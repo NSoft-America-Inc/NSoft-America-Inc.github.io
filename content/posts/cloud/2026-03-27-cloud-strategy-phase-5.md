@@ -4,7 +4,9 @@ date: 2026-03-30T09:00:00-05:00
 weight: 3
 draft: false
 tags: ["BigQuery", "VertexAI", "Gemini", "data-analytics", "manufacturing-AI", "GCP", "AWS"]
-categories: ["Cloud", "Strategy"]
+categories: ["Engineering", "Cloud", "Strategy"]
+topics: ["Platform Engineering"]
+series: ["Cloud Strategy"]
 description: "방대한 제조 현장 데이터를 비즈니스 가치로 전환하기 위한 GCP BigQuery와 Vertex AI의 기술적 우위성 및 데이터 전략 (제5부)"
 author: "NSoft America Engineering Team"
 ---

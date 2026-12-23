@@ -16,22 +16,7 @@ theme = "PaperMod"
   ShowPostNavLinks = true
   disableSpecial1stPost = true
   showDescription = true
-
-  [params.profileMode]
-    enabled = true
-    title = "NSoft America"
-    subtitle = "Innovating through Smart Factory, Logistics, and AI Solutions. We share our technical journey here."
-    imageUrl = "/images/nsoft-tech-logo.png" 
-    imageTitle = "NSoft America Logo"
-    imageWidth = 150
-    imageHeight = 150
-
-    [[params.profileMode.buttons]]
-      name = "View Posts"
-      url = "/posts"
-    [[params.profileMode.buttons]]
-      name = "About NSoft"
-      url = "https://nsoftinc.com"
+  homeIntro = "Innovating through Smart Factory, Logistics, and AI Solutions. We share our technical journey here."
 
  [[params.socialIcons]]
     name = "github"
@@ -39,6 +24,15 @@ theme = "PaperMod"
   [[params.socialIcons]]
     name = "website"
     url = "https://nsoftinc.com"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+  topic = "topics"
+  series = "series"
 
 [permalinks]
   posts = "/posts/:contentbasename/"
@@ -54,68 +48,83 @@ theme = "PaperMod"
   hasCJKLanguage = true
   [languages.ko.params]
     description = "NSoft America 기술 블로그"
-    [languages.ko.params.profileMode]
-      subtitle = "스마트 팩토리, 물류, AI 솔루션을 만드는 과정과 기술적 배움을 공유합니다."
-      [[languages.ko.params.profileMode.buttons]]
-        name = "전체 글 보기"
-        url = "/posts/"
-      [[languages.ko.params.profileMode.buttons]]
-        name = "회사 소개"
-        url = "https://nsoftinc.com"
+    homeIntro = "스마트 팩토리, 물류, AI 솔루션을 만드는 과정과 기술적 배움을 공유합니다."
+    [languages.ko.params.footer]
+      text = "[소식](/categories/news/) · [채용](/recruiting/) · [소개](/about/)"
+
 [languages.en]
   languageCode = "en-US"
   languageName = "English"
   weight = 2
-  [languages.en.params.profileMode]
-    subtitle = "Innovating through Smart Factory, Logistics, and AI Solutions. We share our technical journey here."
-    [[languages.en.params.profileMode.buttons]]
-      name = "View Posts"
-      url = "/en/posts/"
-    [[languages.en.params.profileMode.buttons]]
-      name = "About NSoft"
-      url = "https://nsoftinc.com"
+  [languages.en.params.footer]
+    text = "[News (Korean)](/categories/news/) · [Careers (Korean)](/recruiting/) · [About NSoft](https://nsoftinc.com)"
 
 [[languages.ko.menu.main]]
-  name = "뉴스"
-  url = "/categories/news/"
+  name = "AI Engineering"
+  url = "/topics/ai-engineering/"
   weight = 10
+  params.term = true
 
 [[languages.ko.menu.main]]
-  name = "기술"
-  url = "/categories/tech/"
+  name = "Platform Engineering"
+  url = "/topics/platform-engineering/"
   weight = 20
+  params.term = true
 
 [[languages.ko.menu.main]]
-  name = "클라우드"
-  url = "/categories/cloud/"
+  name = "Product Engineering"
+  url = "/topics/product-engineering/"
   weight = 30
+  params.term = true
+
+[[languages.ko.menu.main]]
+  name = "Trends"
+  url = "/topics/trends/"
+  weight = 40
+  params.term = true
 
 [[languages.ko.menu.main]]
   name = "전체 글"
   url = "/posts/"
-  weight = 40
-
-[[languages.ko.menu.main]]
-  name = "채용"
-  url = "/recruiting/"
   weight = 50
 
 [[languages.ko.menu.main]]
-  name = "소개"
-  url = "/about/"
+  name = "검색"
+  url = "/search/"
   weight = 60
+  identifier = "search"
 
 [[languages.en.menu.main]]
-  name = "Tech"
-  url = "/categories/tech/"
+  name = "AI Engineering"
+  url = "/topics/ai-engineering/"
   weight = 10
+  params.term = true
+
+[[languages.en.menu.main]]
+  name = "Platform Engineering"
+  url = "/topics/platform-engineering/"
+  weight = 20
+  params.term = true
+
+[[languages.en.menu.main]]
+  name = "Product Engineering"
+  url = "/topics/product-engineering/"
+  weight = 30
+  params.term = true
+
+[[languages.en.menu.main]]
+  name = "Trends"
+  url = "/topics/trends/"
+  weight = 40
+  params.term = true
 
 [[languages.en.menu.main]]
   name = "All Posts"
   url = "/posts/"
-  weight = 20
+  weight = 50
 
 [[languages.en.menu.main]]
-  name = "About NSoft"
-  url = "https://nsoftinc.com"
-  weight = 30
+  name = "Search"
+  url = "/search/"
+  weight = 60
+  identifier = "search"

@@ -3,6 +3,7 @@ title: "AI 에이전트는 언제 나눠야 할까요?"
 date: 2026-12-23T09:00:00-06:00
 draft: false
 categories: ["Engineering"]
+topics: ["AI Engineering"]
 tags: ["AI Engineering", "AI Agents"]
 description: "한 에이전트로 시작해 언제 작업을 나누고, 무엇을 따로 검토하며, 다음 세션에 어떤 기록을 넘길지 살펴봅니다."
 author: "NSoft America"

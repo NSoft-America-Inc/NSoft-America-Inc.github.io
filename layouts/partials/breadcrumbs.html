@@ -1,0 +1,35 @@
+{{- $topic := false }}
+{{- with .GetTerms "topics" }}
+    {{- $topic = index . 0 }}
+{{- end }}
+{{- with .Params.parentTopic }}
+    {{- $topic = site.GetPage . }}
+{{- end }}
+{{- if $topic }}
+<nav class="breadcrumbs" aria-label="{{ if eq .Lang "ko" }}현재 위치{{ else }}Current location{{ end }}">
+    <a href="{{ $topic.RelPermalink }}">{{ $topic.Title }}</a>
+    {{- range .GetTerms "series" }}
+        <span aria-hidden="true"> › </span><a href="{{ .RelPermalink }}">{{ .Title }}</a>
+    {{- end }}
+</nav>
+{{- else }}
+{{- if (.Param "ShowBreadCrumbs") -}}
+<div class="breadcrumbs">
+    {{- $url := replace .Parent.Permalink (printf "%s" site.Home.Permalink) "" }}
+    {{- $lang_url := strings.TrimPrefix (printf "%s/" .Lang) $url -}}
+
+    <a href="{{ "" | absLangURL }}">{{ i18n "home" | default "Home" }}</a>
+    {{- $scratch := newScratch }}
+    {{- range $index, $element := split $lang_url "/" }}
+
+    {{- $scratch.Add "path" (printf "%s/" $element )}}
+    {{- $bc_pg := site.GetPage ($scratch.Get "path") -}}
+
+    {{- if (and ($bc_pg) (gt (len . ) 0))}}
+    {{- print "&nbsp;»&nbsp;" | safeHTML -}}<a href="{{ $bc_pg.Permalink }}">{{ $bc_pg.Name }}</a>
+    {{- end }}
+
+    {{- end -}}
+</div>
+{{- end -}}
+{{- end }}

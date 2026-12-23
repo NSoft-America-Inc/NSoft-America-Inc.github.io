@@ -4,7 +4,9 @@ date: 2026-09-12T12:00:00-05:00
 draft: false
 translationKey: loop-engineering-saas
 tags: ["AI-Agents", "Loop-Engineering", "SaaS", "SoftwareEngineering"]
-categories: ["Tech"]
+categories: ["Engineering", "Tech"]
+topics: ["Product Engineering"]
+featured: true
 description: "NSoft-SaaS 개발 기록에서 발견한 통합·완료 판단·중단 복구 문제를 바탕으로, 피드백 Loop의 구조와 첫 실험을 설계합니다."
 author: "NSoft America"
 ---

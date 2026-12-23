@@ -5,6 +5,7 @@ weight: 6
 draft: false
 tags: ["AI", "Semiconductor", "Google", "TurboQuant", "MarketAnalysis"]
 categories: ["News"]
+topics: ["Trends"]
 description: "구글 리서치가 발표한 KV 캐시 압축 알고리즘 'TurboQuant'가 반도체 시장에 던진 파장과 그 기술적 실체를 심층 분석합니다."
 author: "NSoft America"
 ---

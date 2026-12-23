@@ -5,6 +5,7 @@ weight: 2
 draft: false
 tags: ["Robotics", "DangerousEnvironments", "AI-Agents", "ADLINK", "NobleMachines", "IndustrialAI"]
 categories: ["News"]
+topics: ["Trends"]
 description: "ADLINK와 Noble Machines가 손잡고 석유화학, 에너지, 원자력 등 위험 환경에 특화된 휴머노이드 로봇을 개발합니다. 인간을 보호하는 '에이전틱 AI'의 최전선을 분석합니다."
 author: "NSoft America"
 ---

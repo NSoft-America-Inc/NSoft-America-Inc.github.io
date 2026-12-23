@@ -5,6 +5,7 @@ weight: 4
 draft: false
 tags: ["MultimodalAI", "FinanceAutomation", "Gemini", "AI-Agents", "DigitalTransformation"]
 categories: ["News"]
+topics: ["Trends"]
 description: "텍스트를 넘어 시각적 맥락까지 이해하는 '멀티모달 AI'가 어떻게 금융권의 복잡한 비즈니스 로직을 자동화하는지 분석합니다."
 author: "NSoft America"
 ---

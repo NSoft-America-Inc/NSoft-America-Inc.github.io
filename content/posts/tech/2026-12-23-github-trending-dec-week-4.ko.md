@@ -4,7 +4,9 @@ date: 2026-12-23T15:00:00-06:00
 draft: false
 translationKey: github-trending-2026-dec-week-4
 tags: ["GitHub", "AI-Agents", "Gemini", "Rust"]
-categories: ["Tech"]
+categories: ["GitHub Trends", "Tech"]
+topics: ["Trends"]
+series: ["GitHub Trends"]
 description: "12월 4주 GitHub 트렌딩 영상이 소개한 12개 위치를 정리하고, Gemini API 코드를 작성할 때 스킬을 활용하는 흐름을 살펴봅니다."
 author: "NSoft America"
 ---
