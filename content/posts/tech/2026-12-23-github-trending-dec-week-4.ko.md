@@ -1,7 +1,7 @@
 ---
 title: "GitHub 트렌딩 Top 10 +2 (12월 4주)"
 date: 2026-12-23T15:00:00-06:00
-draft: true
+draft: false
 translationKey: github-trending-2026-dec-week-4
 tags: ["GitHub", "AI-Agents", "Gemini", "Rust"]
 categories: ["Tech"]
