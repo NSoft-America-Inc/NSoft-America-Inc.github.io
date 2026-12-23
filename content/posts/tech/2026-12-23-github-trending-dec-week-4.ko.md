@@ -5,6 +5,8 @@ draft: false
 translationKey: github-trending-2026-dec-week-4
 tags: ["GitHub", "AI-Agents", "Gemini", "Rust"]
 categories: ["GitHub Trends", "Tech"]
+topics: ["Trends"]
+series: ["GitHub Trends"]
 description: "12월 4주 GitHub 트렌딩 12개 항목에서 코딩 에이전트의 지침·스킬·플러그인과 개발 도구를 고르는 기준을 살펴봅니다."
 author: "NSoft America"
 ---

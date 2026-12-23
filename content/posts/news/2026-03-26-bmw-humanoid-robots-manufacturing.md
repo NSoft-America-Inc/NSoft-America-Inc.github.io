@@ -5,6 +5,7 @@ weight: 3
 draft: false
 tags: ["BMW", "Humanoid", "Robotics", "PhysicalAI", "Manufacturing"]
 categories: ["News"]
+topics: ["Trends"]
 description: "BMW 그룹이 독일 라이프치히 공장에 유럽 최초로 휴머노이드 로봇 'AEON'을 투입합니다. 테슬라 옵티머스를 넘어선 실질적인 산업용 AI 에이전트의 시대가 열립니다."
 author: "NSoft America"
 ---

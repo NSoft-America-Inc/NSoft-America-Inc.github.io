@@ -1,9 +1,5 @@
 {{- define "main" }}
 
-{{- if (and site.Params.profileMode.enabled .IsHome) }}
-{{- partial "index_profile.html" . }}
-{{- else }} {{/* if not profileMode */}}
-
 {{- if not .IsHome | and .Title }}
 <header class="page-header">
   {{- partial "breadcrumbs.html" . }}
@@ -30,6 +26,21 @@
 </header>
 {{- end }}
 
+{{- with .Params.seriesLinks }}
+<nav class="series-links" aria-label="{{ if eq $.Lang "ko" }}연재{{ else }}Series{{ end }}">
+  <h2>{{ if eq $.Lang "ko" }}연재{{ else }}Series{{ end }}</h2>
+  <ul>
+    {{- range . }}
+    {{- with site.GetPage . }}
+      {{- if .RegularPages }}
+        <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+      {{- end }}
+    {{- end }}
+    {{- end }}
+  </ul>
+</nav>
+{{- end }}
+
 {{- if .Content }}
 <div class="post-content">
   {{- if not (.Param "disableAnchoredHeadings") }}
@@ -42,13 +53,37 @@
 
 {{- if .IsHome }}
 {{- $pages = where site.RegularPages "Type" "in" site.Params.mainSections }}
-{{- $pages = where $pages "Params.hiddenInHomeList" "!=" "true"  }}
+{{- $pages = (where $pages "Params.hiddenInHomeList" "!=" "true").ByDate.Reverse }}
 {{- end }}
 
+{{- if .Params.sortByFilename }}
+{{- $pages = sort $pages "File.BaseFileName" }}
+{{- end }}
 {{- $paginator := .Paginate $pages 4 }}
 
 {{- if and .IsHome site.Params.homeInfoParams (eq $paginator.PageNumber 1) }}
 {{- partial "home_info.html" . }}
+{{- end }}
+
+{{- if and .IsHome (eq $paginator.PageNumber 1) }}
+<header class="page-header">
+  <h1>{{ site.Title }}</h1>
+  <p>{{ site.Params.homeIntro }}</p>
+  {{- partial "social_icons.html" (dict "align" "left") }}
+</header>
+{{- with where $pages "Params.featured" true }}
+<section class="featured-posts" aria-labelledby="featured-posts">
+  <h2 id="featured-posts">{{ if eq $.Lang "ko" }}대표 글{{ else }}Featured posts{{ end }}</h2>
+  <ul>
+    {{- range . }}
+    <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+    {{- end }}
+  </ul>
+</section>
+{{- end }}
+{{- end }}
+{{- if .IsHome }}
+<h2 class="latest-posts">{{ if eq .Lang "ko" }}최신 글{{ else }}Latest posts{{ end }}</h2>
 {{- end }}
 
 {{- $term := .Data.Term }}
@@ -110,7 +145,5 @@
   </nav>
 </footer>
 {{- end }}
-
-{{- end }}{{/* end profileMode */}}
 
 {{- end }}{{- /* end main */ -}}

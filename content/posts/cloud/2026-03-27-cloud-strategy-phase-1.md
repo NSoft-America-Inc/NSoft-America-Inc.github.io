@@ -5,6 +5,9 @@ weight: 7
 draft: false
 tags: ["strategy", "cloud-strategy", "GCP", "AWS", "manufacturing-IT", "executive-report"]
 categories: ["Engineering", "Cloud", "Strategy"]
+topics: ["Platform Engineering"]
+series: ["Cloud Strategy"]
+featured: true
 description: "IDC 2026 수익성 지표 및 Gartner AI 트렌드 분석을 통한 NSoft의 Google Cloud Partner 전환 전략적 타당성 검토"
 author: "NSoft America Engineering Team"
 ---

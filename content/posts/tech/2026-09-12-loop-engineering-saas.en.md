@@ -5,6 +5,8 @@ draft: false
 translationKey: loop-engineering-saas
 tags: ["AI-Agents", "Loop-Engineering", "SaaS", "SoftwareEngineering"]
 categories: ["Engineering", "Tech"]
+topics: ["Product Engineering"]
+featured: true
 description: "What our NSoft-SaaS development records taught us about feedback loops, integration ownership, and resuming interrupted work—and the small experiment we will try next."
 author: "NSoft America"
 ---

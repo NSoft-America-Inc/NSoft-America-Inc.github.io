@@ -5,6 +5,8 @@ weight: 2
 draft: false
 tags: ["GoogleWorkspace", "Gemini", "Antigravity", "productivity", "collaboration", "ecosystem", "GCP"]
 categories: ["Engineering", "Cloud", "Strategy"]
+topics: ["Platform Engineering"]
+series: ["Cloud Strategy"]
 description: "단순 인프라를 넘어 비즈니스 전반의 생산성을 혁신하기 위한 구글 생태계(Workspace + GCP + AI) 통합의 전략적 가치 분석 (제6부)"
 author: "NSoft America Engineering Team"
 ---

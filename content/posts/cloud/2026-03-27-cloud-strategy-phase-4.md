@@ -5,6 +5,8 @@ weight: 4
 draft: false
 tags: ["strategy", "hybrid-cloud", "Anthos", "Edge-AI", "manufacturing-IT", "executive-report"]
 categories: ["Engineering", "Cloud", "Strategy"]
+topics: ["Platform Engineering"]
+series: ["Cloud Strategy"]
 description: "Anthos Bare Metal을 활용한 NSoft의 'Software-Defined Factory' 구현 및 AWS Outposts 대비 CAPEX 절감 및 운영 유연성 분석 (제4부)"
 author: "NSoft America Engineering Team"
 ---

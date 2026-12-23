@@ -62,16 +62,13 @@
         <ul id="menu">
             {{- range site.Menus.main }}
             {{- $menuItemURL := .URL | absLangURL }}
-            {{- if .Params.defaultlanguage }}
-                {{- $menuItemURL = .URL | absURL }}
-            {{- end }}
             {{- if .Params.term }}
                 {{- $term := site.GetPage .URL }}
                 {{- if not (and $term (eq $term.Kind "term") $term.RegularPages) }}
                     {{- continue }}
                 {{- end }}
             {{- end }}
-            {{- $is_search := eq (site.GetPage .KeyName).Layout `search` }}
+            {{- $is_search := eq .Identifier "search" }}
             <li>
                 <a href="{{ $menuItemURL }}" title="{{ .Title | default .Name }} {{- cond $is_search (" (Alt + /)" | safeHTMLAttr) ("" | safeHTMLAttr ) }}"
                 {{- cond $is_search (" accesskey=/" | safeHTMLAttr) ("" | safeHTMLAttr ) }}>

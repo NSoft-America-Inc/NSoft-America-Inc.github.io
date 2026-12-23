@@ -5,6 +5,8 @@ weight: 5
 draft: false
 tags: ["strategy", "finops", "GCP", "ROI", "TCO", "manufacturing-IT", "executive-report"]
 categories: ["Engineering", "Cloud", "Strategy"]
+topics: ["Platform Engineering"]
+series: ["Cloud Strategy"]
 description: "GCP의 Custom Machine Type, SUDs 및 RaMP 펀딩을 통한 NSoft America의 2026 재무 최적화 및 중장기 ROI 시뮬레이션 (제3부)"
 author: "NSoft America Engineering Team"
 ---
